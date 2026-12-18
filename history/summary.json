@@ -4,17 +4,17 @@
     "url": "https://drfelipewanderley.med.br/",
     "icon": "https://icons.duckduckgo.com/ip3/drfelipewanderley.med.br.ico",
     "slug": "site",
-    "status": "down",
-    "uptime": "94.18%",
-    "uptimeDay": "85.12%",
-    "uptimeWeek": "88.07%",
-    "uptimeMonth": "94.18%",
-    "uptimeYear": "94.18%",
-    "time": 506,
-    "timeDay": 385,
-    "timeWeek": 471,
-    "timeMonth": 506,
-    "timeYear": 506,
+    "status": "up",
+    "uptime": "93.86%",
+    "uptimeDay": "79.44%",
+    "uptimeWeek": "87.26%",
+    "uptimeMonth": "93.86%",
+    "uptimeYear": "93.86%",
+    "time": 502,
+    "timeDay": 383,
+    "timeWeek": 467,
+    "timeMonth": 502,
+    "timeYear": 502,
     "dailyMinutesDown": {
       "2026-12-02": 123,
       "2026-12-08": 78,
@@ -24,7 +24,7 @@
       "2026-12-15": 238,
       "2026-12-16": 213,
       "2026-12-17": 205,
-      "2026-12-18": 56
+      "2026-12-18": 138
     }
   },
   {
@@ -32,17 +32,17 @@
     "url": "https://drfelipewanderley.med.br/crm/",
     "icon": "https://icons.duckduckgo.com/ip3/drfelipewanderley.med.br.ico",
     "slug": "crm",
-    "status": "down",
-    "uptime": "94.55%",
-    "uptimeDay": "86.49%",
-    "uptimeWeek": "88.84%",
-    "uptimeMonth": "94.55%",
-    "uptimeYear": "94.55%",
-    "time": 541,
+    "status": "up",
+    "uptime": "94.23%",
+    "uptimeDay": "80.80%",
+    "uptimeWeek": "88.03%",
+    "uptimeMonth": "94.23%",
+    "uptimeYear": "94.23%",
+    "time": 536,
     "timeDay": 372,
-    "timeWeek": 509,
-    "timeMonth": 541,
-    "timeYear": 541,
+    "timeWeek": 503,
+    "timeMonth": 536,
+    "timeYear": 536,
     "dailyMinutesDown": {
       "2026-12-02": 118,
       "2026-12-08": 73,
@@ -52,7 +52,7 @@
       "2026-12-15": 228,
       "2026-12-16": 198,
       "2026-12-17": 186,
-      "2026-12-18": 51
+      "2026-12-18": 133
     }
   }
 ]
