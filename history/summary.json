@@ -6,7 +6,7 @@
     "slug": "site",
     "status": "down",
     "uptime": "92.77%",
-    "uptimeDay": "82.17%",
+    "uptimeDay": "82.15%",
     "uptimeWeek": "84.33%",
     "uptimeMonth": "92.77%",
     "uptimeYear": "92.77%",
@@ -36,7 +36,7 @@
     "slug": "crm",
     "status": "down",
     "uptime": "93.27%",
-    "uptimeDay": "84.20%",
+    "uptimeDay": "84.18%",
     "uptimeWeek": "85.39%",
     "uptimeMonth": "93.27%",
     "uptimeYear": "93.27%",
@@ -55,7 +55,8 @@
       "2026-12-16": 198,
       "2026-12-17": 186,
       "2026-12-18": 285,
-      "2026-12-19": 227
+      "2026-12-19": 227,
+      "2026-12-20": 0
     }
   }
 ]
